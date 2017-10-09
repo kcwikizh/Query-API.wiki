@@ -47,7 +47,7 @@
 
     2、请求参数：
        "query"："map"，
-       "map"：mapNo，
+       "mapno"：mapNo，
        获取地图的图片和战斗点数组。形如：
        {"img":url,"point":String[pointName,pointName,······]}
        实例：
@@ -59,11 +59,11 @@
 
     3、请求参数：
        "query"："point"，
-       "map"：mapNo，
+       "mapno"：mapNo，
        "point"：pointName，
        可选参数（仅针对活动图）：
-       difficulty：[3,2,1](三选一，分别表示甲、乙、丙),
-       assessment: [SAB,SA,S](三选一，分别表示各个包含的评价),
+       "difficulty"：[3,2,1](三选一，分别表示甲、乙、丙),
+       "assessment": [SAB,SA,S](三选一，分别表示各个包含的评价),
        获取该点的掉落数据。形如：
        {"非稀有": {
            "舰娘": {
