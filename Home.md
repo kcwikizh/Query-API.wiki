@@ -1,10 +1,10 @@
 **Welcome to the wechatApp-api wiki!**
 
 目录
-1. POI掉落查询<font color="#1E90FF"><b><a href="https://zh.kcwiki.org/wiki/%E8%88%B0%E5%A8%98%E7%99%BE%E7%A7%91">舰娘百科</a></b></font>
-2. 带路制空速查
-3. 远征信息查询
-4. 明石工厂
+1. <font color="#1E90FF"><b><a href="https://github.com/kcwikizh/Query-API/wiki/POI%E6%8E%89%E8%90%BD%E6%9F%A5%E8%AF%A2">POI掉落查询</a></b></font>
+2. <font color="#1E90FF"><b><a href="https://github.com/kcwikizh/Query-API/wiki/%E5%B8%A6%E8%B7%AF%E5%88%B6%E7%A9%BA%E9%80%9F%E6%9F%A5">带路制空速查</a></b></font>
+3. <font color="#1E90FF"><b><a href="https://github.com/kcwikizh/Query-API/wiki/%E8%BF%9C%E5%BE%81%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2">远征信息查询</a></b></font>
+4. <font color="#1E90FF"><b><a href="https://github.com/kcwikizh/Query-API/wiki/%E6%98%8E%E7%9F%B3%E5%B7%A5%E5%8E%82">明石工厂</a></b></font>
 
 ### 使用说明（尚未完善容错机制）
     附带请求参数访问：https://wx.kcwiki.org/query
