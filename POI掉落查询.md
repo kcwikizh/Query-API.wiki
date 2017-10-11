@@ -1,4 +1,4 @@
-### POI掉落查询
+
     数据来源：https://db.kcwiki.org/drop/
     1、请求参数：
        "query"："area"，
