@@ -1,7 +1,7 @@
 **Welcome to the wechatApp-api wiki!**
 
 目录
-1. POI掉落查询
+1. POI掉落查询<font color="#1E90FF"><b><a href="https://zh.kcwiki.org/wiki/%E8%88%B0%E5%A8%98%E7%99%BE%E7%A7%91">舰娘百科</a></b></font>
 2. 带路制空速查
 3. 远征信息查询
 4. 明石工厂
